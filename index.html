@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #111;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+header h2 {
+  font-weight: 600;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #00b894;
+}
+
+/* Sections */
+section {
+  padding: 70px 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+/* Home */
+.home {
+  text-align: center;
+}
+
+.home img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.home button {
+  padding: 12px 20px;
+  background: #00b894;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.home button:hover {
+  background: #019875;
+}
+
+/* About */
+.about p {
+  line-height: 1.6;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #00b894;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 14px;
+}
+
+/* Projects */
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px 0;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.project-card a {
+  text-decoration: none;
+  color: #00b894;
+  font-weight: 500;
+}
+
+/* Links */
+.links a {
+  display: block;
+  background: #111;
+  color: white;
+  padding: 12px;
+  margin: 10px 0;
+  text-decoration: none;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.links a:hover {
+  background: #00b894;
+}
+
+/* Contact */
+.contact p {
+  margin: 5px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+  margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2>My Portfolio</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#links">Links</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="home">
+  <img src="https://via.placeholder.com/150" alt="Profile">
+  <h1>Hira Irfan</h1>
+  <p>Web Developer | Designer | Creator</p>
+  <button onclick="showMessage()">Hire Me</button>
+</section>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>
+    I’m a creative web developer who loves designing beautiful and functional websites. I enjoy experimenting with new ideas and bringing them to life through code. My goal is to build websites that are simple, fast, and visually appealing. I’m constantly learning and exploring new tools to grow as a developer.
+
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Design</span>
+    <span>Editing</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>Final projet</h3>
+    <p>A skincare and cosmetics website built with a modern design to display beauty products and provide a smooth, user-friendly browsing experience.</p>
+    <a href="#">Github</a>
+  </div>
+
+  <div class="project-card">
+    <h3>Other projects.</h3>
+    <p>I have worked on several website projects that showcase my creativity and technical skills as a web developer. Each project focuses on modern design, responsive layouts, and smooth user experience. From portfolio and business websites to product-based platforms, I aim to create visually appealing and functional websites that meet user needs. These projects have helped me strengthen my problem-solving abilities and improve my expertise in web development.
+</p>
+    <a href="#">Github</a>
+  </div>
+
+</section>
+
+<section id="links">
+  <h2>My Links</h2>
+  <div class="links">
+    <a href="https://hirai9023.github.io/skin-care-cosmetics/" target="_blank">GitHub</a>
+    <a href="https://hirai9023.github.io/weight-converter/" target="_blank">Github</a>
+    <a href="https://hirai9023.github.io/atm-machine/" target="_blank">Github</a>
+    <a href="https://hirai9023.github.io/my-calculator/" target="_blank">Github</a>
+    <a href="https://hirai9023.github.io/restaurant-website/" target="_blank">Github</a>
+    <a href="https://hirai9023.github.io/Alfredo-pasta/" target="_blank">Github</a>
+    <a href="https://hirai9023.github.io/food/" target="_blank">Github</a>
+    <a href="https://hirai9023.github.io/glint-colorlib/" target="_blank">Github</a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email: hirairfan224@gmail.com</p>
+  <p>Phone: +923442001996</p>
+</section>
+
+<footer>
+  © 2026 Hira Irfan | Portfolio Website
+</footer>
+
+<script>
+function showMessage() {
+  alert("Thanks for visiting my portfolio!");
+}
+</script>
+
+</body>
+</html>
